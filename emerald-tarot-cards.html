@@ -1,0 +1,1114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emerald Tarot Cards | Traditional Tarot Guidance with Christoff</title>
+    <meta name="description" content="Discover thoughtful tarot readings with Christoff, drawing on 45 years of experience and age-old tarot traditions.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-deep: #071b16;
+            --bg-card: #0d2921;
+            --bg-elevated: #12382c;
+            --gold: #d8b86a;
+            --gold-light: #f3dfaa;
+            --gold-dim: #a9873e;
+            --purple: #527b68;
+            --purple-light: #83a88f;
+            --text-primary: #f7f4e9;
+            --text-secondary: #d2d9ce;
+            --text-muted: #a6b5a7;
+            --border: rgba(216, 184, 106, 0.26);
+            --glow: rgba(216, 184, 106, 0.13);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-deep);
+            color: var(--text-primary);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Background stars effect */
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image:
+                radial-gradient(1px 1px at 20% 30%, rgba(243,223,170,0.22) 0%, transparent 100%),
+                radial-gradient(1px 1px at 40% 70%, rgba(243,223,170,0.16) 0%, transparent 100%),
+                radial-gradient(1.5px 1.5px at 60% 20%, rgba(243,223,170,0.18) 0%, transparent 100%),
+                radial-gradient(1px 1px at 80% 50%, rgba(243,223,170,0.15) 0%, transparent 100%),
+                radial-gradient(1px 1px at 10% 80%, rgba(243,223,170,0.12) 0%, transparent 100%),
+                radial-gradient(1.5px 1.5px at 90% 10%, rgba(243,223,170,0.16) 0%, transparent 100%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Navigation */
+        nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(12, 10, 20, 0.9);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid var(--border);
+            z-index: 100;
+            padding: 16px 0;
+        }
+
+        nav .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Cinzel', serif;
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: var(--gold);
+            letter-spacing: 2px;
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 28px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 400;
+            letter-spacing: 0.5px;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--gold);
+        }
+
+        .nav-cta {
+            background: linear-gradient(135deg, var(--gold-dim), var(--gold));
+            color: var(--bg-deep) !important;
+            padding: 8px 18px;
+            border-radius: 30px;
+            font-weight: 500 !important;
+        }
+
+        .nav-cta:hover {
+            opacity: 0.9;
+        }
+
+        /* Mobile menu */
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: var(--gold);
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 120px 20px 80px;
+            position: relative;
+        }
+
+        .hero-content {
+            max-width: 700px;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            font-family: 'Cinzel', serif;
+            font-size: 0.75rem;
+            letter-spacing: 3px;
+            color: var(--gold);
+            border: 1px solid var(--border);
+            padding: 8px 20px;
+            border-radius: 30px;
+            margin-bottom: 28px;
+            background: rgba(212, 175, 55, 0.05);
+        }
+
+        .hero h1 {
+            font-family: 'Cinzel', serif;
+            font-size: clamp(2.4rem, 6vw, 3.8rem);
+            font-weight: 600;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, var(--gold-light), var(--gold), var(--gold-dim));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero p {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.35rem;
+            color: var(--text-secondary);
+            margin-bottom: 40px;
+            font-weight: 400;
+            line-height: 1.5;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            border-radius: 40px;
+            font-size: 0.95rem;
+            font-weight: 500;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--gold), var(--gold-light));
+            color: var(--bg-deep);
+            box-shadow: 0 4px 20px rgba(212, 175, 55, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 28px rgba(212, 175, 55, 0.45);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--gold);
+            border: 1px solid var(--gold);
+        }
+
+        .btn-secondary:hover {
+            background: rgba(212, 175, 55, 0.1);
+            transform: translateY(-2px);
+        }
+
+        /* Section styling */
+        section {
+            padding: 90px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .section-header h2 {
+            font-family: 'Cinzel', serif;
+            font-size: clamp(1.8rem, 4vw, 2.4rem);
+            color: var(--gold);
+            margin-bottom: 12px;
+            font-weight: 500;
+        }
+
+        .section-header p {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        /* Daily Reading Section */
+        .daily-reading {
+            background: linear-gradient(180deg, transparent, rgba(28, 25, 41, 0.5), transparent);
+        }
+
+        .card-display {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 40px 30px;
+            max-width: 500px;
+            margin: 0 auto;
+            text-align: center;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3), 0 0 30px var(--glow);
+            position: relative;
+        }
+
+        .card-display::before {
+            content: '✦';
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--bg-deep);
+            color: var(--gold);
+            font-size: 1.2rem;
+            padding: 0 12px;
+        }
+
+        .card-image {
+            width: 160px;
+            height: 280px;
+            background: linear-gradient(145deg, #1a1528, #2a2438);
+            border: 2px solid var(--gold-dim);
+            border-radius: 12px;
+            margin: 0 auto 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Cinzel', serif;
+            color: var(--gold);
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .card-image::after {
+            content: '';
+            position: absolute;
+            inset: 8px;
+            border: 1px solid rgba(212, 175, 55, 0.3);
+            border-radius: 8px;
+        }
+
+        .card-name {
+            font-family: 'Cinzel', serif;
+            font-size: 1.5rem;
+            color: var(--gold-light);
+            margin-bottom: 8px;
+        }
+
+        .card-meaning {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.15rem;
+            color: var(--text-secondary);
+            font-style: italic;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+
+        .card-interpretation {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+            line-height: 1.7;
+        }
+
+        /* Services / Packages */
+        .packages {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 24px;
+            margin-top: 20px;
+        }
+
+        .package {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 32px 24px;
+            text-align: center;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .package:hover {
+            transform: translateY(-6px);
+            border-color: var(--gold-dim);
+            box-shadow: 0 12px 40px rgba(0,0,0,0.3), 0 0 20px var(--glow);
+        }
+
+        .package.featured {
+            border-color: var(--gold);
+            background: linear-gradient(180deg, var(--bg-elevated), var(--bg-card));
+        }
+
+        .package.featured::before {
+            content: 'Most Popular';
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(135deg, var(--gold), var(--gold-light));
+            color: var(--bg-deep);
+            font-size: 0.7rem;
+            font-weight: 600;
+            padding: 4px 14px;
+            border-radius: 20px;
+            letter-spacing: 0.5px;
+        }
+
+        .package-name {
+            font-family: 'Cinzel', serif;
+            font-size: 1.25rem;
+            color: var(--gold);
+            margin-bottom: 8px;
+        }
+
+        .package-price {
+            font-family: 'Cinzel', serif;
+            font-size: 2.2rem;
+            color: var(--text-primary);
+            margin-bottom: 4px;
+        }
+
+        .package-price span {
+            font-size: 1rem;
+            color: var(--text-muted);
+        }
+
+        .package-desc {
+            font-size: 0.9rem;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+
+        .package ul {
+            list-style: none;
+            margin-bottom: 28px;
+            text-align: left;
+        }
+
+        .package ul li {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            padding: 8px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+            padding-left: 24px;
+            position: relative;
+        }
+
+        .package ul li::before {
+            content: '✧';
+            position: absolute;
+            left: 0;
+            color: var(--gold);
+            font-size: 0.8rem;
+        }
+
+        .package .btn {
+            width: 100%;
+            text-align: center;
+        }
+
+        /* About Section */
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about-image {
+            width: 100%;
+            aspect-ratio: 1;
+            background: linear-gradient(145deg, #1a1528, #2a2438);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Cinzel', serif;
+            color: var(--gold-dim);
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+
+        .about-text h2 {
+            font-family: 'Cinzel', serif;
+            font-size: 2rem;
+            color: var(--gold);
+            margin-bottom: 20px;
+        }
+
+        .about-text p {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            margin-bottom: 16px;
+            line-height: 1.7;
+        }
+
+        /* Testimonials */
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .testimonial {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 28px;
+        }
+
+        .testimonial-text {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.15rem;
+            color: var(--text-secondary);
+            font-style: italic;
+            margin-bottom: 20px;
+            line-height: 1.6;
+        }
+
+        .testimonial-author {
+            font-size: 0.85rem;
+            color: var(--gold);
+            font-weight: 500;
+        }
+
+        /* Contact Section */
+        .contact-box {
+            background: var(--bg-card);
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 50px 40px;
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+
+        .contact-box h2 {
+            font-family: 'Cinzel', serif;
+            font-size: 1.8rem;
+            color: var(--gold);
+            margin-bottom: 12px;
+        }
+
+        .contact-box > p {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            margin-bottom: 30px;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 16px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+
+        .social-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 12px 22px;
+            border-radius: 30px;
+            background: var(--bg-elevated);
+            border: 1px solid var(--border);
+            color: var(--text-primary);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: all 0.3s;
+        }
+
+        .social-btn:hover {
+            border-color: var(--gold);
+            background: rgba(212, 175, 55, 0.1);
+            color: var(--gold);
+        }
+
+        .email-signup {
+            display: flex;
+            gap: 10px;
+            max-width: 400px;
+            margin: 0 auto;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .email-signup input {
+            flex: 1;
+            min-width: 200px;
+            padding: 14px 20px;
+            border-radius: 30px;
+            border: 1px solid var(--border);
+            background: var(--bg-deep);
+            color: var(--text-primary);
+            font-size: 0.95rem;
+            outline: none;
+        }
+
+        .email-signup input::placeholder {
+            color: var(--text-muted);
+        }
+
+        .email-signup input:focus {
+            border-color: var(--gold);
+        }
+
+        /* Footer */
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 30px 0;
+            text-align: center;
+        }
+
+        footer p {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        footer a {
+            color: var(--gold-dim);
+            text-decoration: none;
+        }
+
+        /* ========== MOBILE RESPONSIVE STYLES ========== */
+
+        /* Tablet and below */
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 16px;
+            }
+
+            /* Navigation */
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: rgba(12, 10, 20, 0.98);
+                backdrop-filter: blur(16px);
+                flex-direction: column;
+                padding: 20px 16px 28px;
+                border-bottom: 1px solid var(--border);
+                gap: 8px;
+                box-shadow: 0 12px 30px rgba(0,0,0,0.4);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .nav-links li {
+                width: 100%;
+            }
+
+            .nav-links a {
+                display: block;
+                padding: 14px 16px;
+                font-size: 1rem;
+                border-radius: 10px;
+                text-align: center;
+            }
+
+            .nav-links a:hover,
+            .nav-links a:active {
+                background: rgba(212, 175, 55, 0.1);
+                color: var(--gold);
+            }
+
+            .nav-cta {
+                margin-top: 8px;
+                text-align: center;
+            }
+
+            .menu-toggle {
+                display: block;
+                background: none;
+                border: none;
+                color: var(--gold);
+                font-size: 1.6rem;
+                cursor: pointer;
+                padding: 6px 10px;
+                line-height: 1;
+            }
+
+            /* Hero */
+            .hero {
+                min-height: auto;
+                padding: 120px 16px 70px;
+            }
+
+            .hero h1 {
+                font-size: 2.3rem;
+            }
+
+            .hero p {
+                font-size: 1.2rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                align-items: center;
+                gap: 12px;
+            }
+
+            .hero-buttons .btn {
+                width: 100%;
+                max-width: 300px;
+                padding: 16px 24px;
+            }
+
+            /* Sections */
+            section {
+                padding: 60px 0;
+            }
+
+            .section-header {
+                margin-bottom: 36px;
+            }
+
+            .section-header h2 {
+                font-size: 1.7rem;
+            }
+
+            /* Daily Card */
+            .card-display {
+                padding: 32px 20px;
+            }
+
+            .card-image {
+                width: 140px;
+                height: 245px;
+            }
+
+            /* Packages */
+            .packages {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .package {
+                padding: 28px 20px;
+            }
+
+            /* About */
+            .about-content {
+                grid-template-columns: 1fr;
+                gap: 28px;
+            }
+
+            .about-image {
+                max-width: 260px;
+                margin: 0 auto;
+            }
+
+            .about-text h2 {
+                font-size: 1.7rem;
+                text-align: center;
+            }
+
+            .about-text p {
+                font-size: 1.15rem;
+                text-align: center;
+            }
+
+            /* Testimonials */
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            /* Contact */
+            .contact-box {
+                padding: 36px 20px;
+            }
+
+            .contact-box h2 {
+                font-size: 1.6rem;
+            }
+
+            .social-links {
+                flex-direction: column;
+                align-items: center;
+                gap: 12px;
+            }
+
+            .social-btn {
+                width: 100%;
+                max-width: 260px;
+                justify-content: center;
+                padding: 14px 20px;
+            }
+
+            .email-signup {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .email-signup input {
+                width: 100%;
+                max-width: 300px;
+                min-width: 0;
+                text-align: center;
+            }
+
+            .email-signup .btn {
+                width: 100%;
+                max-width: 300px;
+            }
+        }
+
+        /* Small phones */
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero-badge {
+                font-size: 0.7rem;
+                letter-spacing: 2px;
+                padding: 7px 16px;
+            }
+
+            .card-image {
+                width: 130px;
+                height: 230px;
+                font-size: 0.8rem;
+            }
+
+            .card-name {
+                font-size: 1.35rem;
+            }
+
+            .package-price {
+                font-size: 2rem;
+            }
+
+            .btn {
+                font-size: 0.95rem;
+            }
+        }
+
+        /* Very small phones */
+        @media (max-width: 360px) {
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+
+            .container {
+                padding: 0 14px;
+            }
+        }
+
+        /* Safe area for notched iPhones */
+        @supports (padding: max(0px)) {
+            nav {
+                padding-left: max(16px, env(safe-area-inset-left));
+                padding-right: max(16px, env(safe-area-inset-right));
+            }
+
+            body {
+                padding-left: env(safe-area-inset-left);
+                padding-right: env(safe-area-inset-right);
+            }
+        }
+
+        /* Emerald Tarot Cards — refined brand finish */
+        nav { background: rgba(7, 27, 22, 0.94); }
+        .logo { font-size: clamp(.82rem, 2.3vw, 1.18rem); letter-spacing: 1.4px; }
+        .hero { background: radial-gradient(ellipse at 50% 42%, rgba(31, 91, 66, .38), transparent 62%); }
+        .hero h1 { text-shadow: 0 8px 34px rgba(0,0,0,.18); }
+        .hero-badge { background: rgba(216,184,106,.08); }
+        .card-display, .package, .testimonial, .contact-box {
+            box-shadow: 0 18px 48px rgba(0,0,0,.18);
+        }
+        .card-image {
+            background:
+              radial-gradient(circle at 50% 42%, rgba(216,184,106,.22), transparent 43%),
+              linear-gradient(145deg, #174a37, #09251d);
+            border: 2px solid var(--gold);
+        }
+        .card-image::before {
+            content: '✧';
+            color: var(--gold-light);
+            font-size: 4.2rem;
+            line-height: 1;
+            text-shadow: 0 0 24px rgba(243,223,170,.4);
+        }
+        .about-image {
+            background:
+              radial-gradient(circle at 50% 42%, rgba(216,184,106,.18), transparent 42%),
+              linear-gradient(145deg, #174a37, #09251d);
+            min-height: 260px;
+            position: relative;
+            overflow: hidden;
+        }
+        .about-image::before {
+            content: '✧';
+            position: absolute;
+            font-size: 7rem;
+            color: var(--gold);
+            opacity: .8;
+        }
+        .about-image { font-size: 0; }
+        .package.featured { box-shadow: 0 18px 48px rgba(0,0,0,.22), 0 0 30px var(--glow); }
+        .contact-box { background: linear-gradient(145deg, #12382c, #0b241d); }
+        @media (max-width: 480px) {
+            .logo { max-width: 230px; line-height: 1.35; }
+        }
+\n    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <a href="#" class="logo">EMERALD TAROT CARDS</a>
+            <ul class="nav-links">
+                <li><a href="#daily">Daily Card</a></li>
+                <li><a href="#readings">Readings</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact" class="nav-cta">Book Now</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Menu">☰</button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">45 YEARS OF TAROT EXPERIENCE</div>
+            <h1>Wisdom in the Cards.<br>Clarity for Your Path.</h1>
+            <p>Discover thoughtful tarot guidance with Christoff, shaped by 45 years of experience and a respect for age-old tarot traditions.</p>
+            <p style="font-family: 'Cinzel', serif; color: var(--gold); font-size: .88rem; letter-spacing: 2px; margin-top: -20px;">TRADITION • INTUITION • PERSPECTIVE</p>
+            <div class="hero-buttons">
+                <a href="#readings" class="btn btn-primary">Book a Reading</a>
+                <a href="#daily" class="btn btn-secondary">Today’s Card</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Daily Reading -->
+    <section class="daily-reading" id="daily">
+        <div class="container">
+            <div class="section-header">
+                <h2>Today’s Card</h2>
+                <p>A timeless card reflection to bring perspective to your day</p>
+            </div>
+            
+            <div class="card-display">
+                <div class="card-image">
+                    THE SUN
+                </div>
+                <div class="card-name">The Sun</div>
+                <div class="card-meaning">Joy • Success • Vitality</div>
+                <div class="card-interpretation">
+                    A bright chapter is unfolding. Today carries warmth, clarity, and a sense of things finally moving in your favour. Allow yourself to feel optimistic — good news, recognition, or simple happiness is closer than you think. Step into the light with confidence.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personal Readings -->
+    <section id="readings">
+        <div class="container">
+            <div class="section-header">
+                <h2>Personal Readings</h2>
+                <p>One-to-one guidance tailored to your question or situation</p>
+            </div>
+
+            <div class="packages">
+                <!-- Package 1 -->
+                <div class="package">
+                    <div class="package-name">Single Card</div>
+                    <div class="package-price">£2.99</div>
+                    <div class="package-desc">Quick clarity on one question</div>
+                    <ul>
+                        <li>One focused card</li>
+                        <li>Written interpretation</li>
+                        <li>Delivered within 24 hours</li>
+                        <li>Ideal for daily guidance</li>
+                    </ul>
+                    <a href="https://paypal.me/ChristopherOhare659/2.99" class="btn btn-secondary" target="_blank">Pay with PayPal</a>
+                </div>
+
+                <!-- Package 2 - Featured -->
+                <div class="package featured">
+                    <div class="package-name">Three Card Spread</div>
+                    <div class="package-price">£9.99</div>
+                    <div class="package-desc">Past • Present • Future</div>
+                    <ul>
+                        <li>Three-card spread</li>
+                        <li>Detailed written reading</li>
+                        <li>Optional voice note</li>
+                        <li>Delivered within 48 hours</li>
+                        <li>Most popular choice</li>
+                    </ul>
+                    <a href="https://paypal.me/ChristopherOhare659/9.99" class="btn btn-primary" target="_blank">Pay with PayPal</a>
+                </div>
+
+                <!-- Package 3 -->
+                <div class="package">
+                    <div class="package-name">Deep Dive</div>
+                    <div class="package-price">£24.99</div>
+                    <div class="package-desc">Full exploration of your path</div>
+                    <ul>
+                        <li>Celtic Cross or custom spread</li>
+                        <li>In-depth written reading</li>
+                        <li>Voice note included</li>
+                        <li>Follow-up question</li>
+                        <li>Delivered within 48–72 hours</li>
+                    </ul>
+                    <a href="https://paypal.me/ChristopherOhare659/24.99" class="btn btn-secondary" target="_blank">Pay with PayPal</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    Your Photo<br>or Cards Here
+                </div>
+                <div class="about-text">
+                    <h2>Meet Christoff</h2>
+                    <p>
+                        Welcome to Emerald Tarot Cards. I’m Christoff, and I bring 45 years of experience in tarot reading to every consultation.
+                    </p>
+                    <p>
+                        My approach honours age-old tarot traditions while offering clear, thoughtful and compassionate interpretations for modern life.
+                    </p>
+                    <p>
+                        Whether you are reflecting on relationships, facing a crossroads or looking for a fresh perspective, a reading can help you explore the questions that matter to you. The cards offer guidance for reflection — your choices always remain your own.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section>
+        <div class="container">
+            <div class="section-header">
+                <h2>Kind Words</h2>
+                <p>What people have said about their readings</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial">
+                    <div class="testimonial-text">
+                        “The three-card reading gave me exactly the clarity I needed during a difficult decision. It felt personal and genuinely helpful.”
+                    </div>
+                    <div class="testimonial-author">— Sarah M.</div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-text">
+                        “I look forward to the daily card every morning. It’s become a small ritual that centres me before the day begins.”
+                    </div>
+                    <div class="testimonial-author">— James T.</div>
+                </div>
+                <div class="testimonial">
+                    <div class="testimonial-text">
+                        “Warm, insightful, and no-nonsense. The deep dive reading helped me understand patterns I’d been stuck in for years.”
+                    </div>
+                    <div class="testimonial-author">— Aisha K.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="container">
+            <div class="contact-box">
+                <h2>Book Your Reading</h2>
+                <p>Select the reading that suits you and pay securely through PayPal. After payment, send Christoff your question and preferred delivery method (written reading or voice note).</p>
+
+                <a href="https://paypal.me/ChristopherOhare659" class="btn btn-primary" target="_blank" style="margin-bottom: 28px; padding: 16px 36px; font-size: 1.05rem;">
+                    Pay with PayPal
+                </a>
+
+                <div class="social-links">
+                    <a href="https://instagram.com/" class="social-btn" target="_blank">Instagram</a>
+                    <a href="https://tiktok.com/" class="social-btn" target="_blank">TikTok</a>
+                    <a href="https://wa.me/44" class="social-btn" target="_blank">WhatsApp</a>
+                </div>
+
+                <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 20px;">
+                    Or join the free daily card list
+                </p>
+
+                <div class="email-signup">
+                    <input type="email" placeholder="Your email address">
+                    <a href="#" class="btn btn-primary" style="padding: 14px 24px;">Subscribe</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2026 Emerald Tarot Cards · Readings with Christoff · All rights reserved</p>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        menuToggle.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            // Change icon between ☰ and ✕
+            menuToggle.textContent = navLinks.classList.contains('active') ? '✕' : '☰';
+        });
+
+        // Close menu when a link is clicked
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                menuToggle.textContent = '☰';
+            });
+        });
+
+        // Close menu on window resize (if going back to desktop)
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 768) {
+                navLinks.classList.remove('active');
+                menuToggle.textContent = '☰';
+            }
+        });
+    </script>
+</body>
+</html>
